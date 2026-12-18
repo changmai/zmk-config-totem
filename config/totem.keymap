@@ -350,10 +350,10 @@
 
         overwatch {
             bindings = <
-            &kp TAB           &kp Q  &kp W  &kp E  &kp R        &trans  &trans  &trans  &trans  &trans
-            &kp LEFT_SHIFT    &kp A  &kp S  &kp D  &kp F        &trans  &trans  &trans  &trans  &trans
-&kp ESCAPE  &kp LEFT_CONTROL  &kp Z  &kp X  &kp C  &kp V        &trans  &trans  &trans  &trans  &trans  &trans
-                                     &none  &kp V  &kp SPACE    &to 0   &trans  &trans
+                &kp Q             &none  &kp W  &kp E  &kp R        &trans  &trans  &trans  &trans  &trans
+                &none             &kp A  &kp S  &kp D  &kp F        &trans  &trans  &trans  &trans  &trans
+&kp LEFT_SHIFT  &kp LEFT_CONTROL  &kp Z  &kp X  &kp C  &kp V        &trans  &trans  &trans  &trans  &trans  &trans
+                                         &none  &kp V  &kp SPACE    &to 0   &trans  &trans
             >;
         };
     };
